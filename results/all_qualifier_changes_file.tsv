@@ -1,4 +1,6 @@
 revision	user	date	chromosome	systematic_id	primary_name	feature_type	qualifier_type	added_or_removed	value
+12433	vw253	2026-11-28	II	SPBC577.03c	nat9	CDS	product	added	tubulin N-terminal-methionine acetyltransferase Nat9, implicated in tubulin maturation, or regulation of microtubule cytoskeleton organization
+12433	vw253	2026-11-28	II	SPBC577.03c	nat9	CDS	product	removed	tubulin N-terminal-methionine acetyltransferase Nat9
 12428	vw253	2026-11-24	II	SPBC1539.02		CDS	product	added	nuclear protein, human IK ortholog, implicated in meiotic chromosome segregation, splicing, or RNA surveillance
 12428	vw253	2026-11-24	II	SPBC1539.02		CDS	product	removed	nuclear protein, human IK ortholog, implicated in meiotic chromosome segregation in fission yeast, splicing or spindle checkpoint in human
 12424	vw253	2026-11-23	I	SPAC1039.10	mmf2	CDS	product	added	mitochondrial matrix deaminase-like, YjgF family protein Mmf2, reactive intermediate imine deaminase A homolog, NNf2, implicated in detoxification and branched amino acid biosynthesis, translation, mRNA stabilization and protein folding
