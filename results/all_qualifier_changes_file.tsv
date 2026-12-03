@@ -1,4 +1,46 @@
 revision	user	date	chromosome	systematic_id	primary_name	feature_type	qualifier_type	added_or_removed	value
+12439	vw253	2026-11-30	III	SPCC1919.12c	erm2	CDS	product	added	multi-spanning vacuolar membrane or ER peptidase M28 family, implicated in protein maturation or catabolism, or ERAD
+12439	vw253	2026-11-30	III	SPCC1919.12c	erm2	CDS	product	removed	multi-spanning vacuolar membrane peptidase M28 family, implicated in protein maturation or catabolism
+12436	vw253	2026-11-29	I	SPAC1B3.08		CDS	product	added	TREX2 complex Pci2 subunit-like, implicated in mRNA surveillance, processing or splicing
+12436	vw253	2026-11-29	I	SPAC1B3.08		CDS	product	removed	TREX2 complex subunit-like, poorly characterized, implicated in transcription or RNA surveillance
+12436	vw253	2026-11-29	I	SPAC23G3.08c	ubp7	CDS	colour	added	7
+12436	vw253	2026-11-29	I	SPAC23G3.08c	ubp7	CDS	colour	removed	10
+12436	vw253	2026-11-29	I	SPAC23G3.08c	ubp7	CDS	product	added	histone H2A deubiquitinase Ubp7
+12436	vw253	2026-11-29	I	SPAC23G3.08c	ubp7	CDS	product	removed	ubiquitin C-terminal hydrolase Ubp7
+12436	vw253	2026-11-29	I	SPAC25H1.04	mug105	CDS	colour	added	7
+12436	vw253	2026-11-29	I	SPAC25H1.04	mug105	CDS	colour	removed	10
+12436	vw253	2026-11-29	I	SPAC25H1.04	mug105	CDS	product	added	RPA-stimulated K63-selective deubiquitinase in DNA repair
+12436	vw253	2026-11-29	I	SPAC25H1.04	mug105	CDS	product	removed	K48-linkage specific deubiquitinase, implicated in DNA damage response
+12436	vw253	2026-11-29	I	SPAC26H5.09c		CDS	product	added	gfo/idh/mocA family NAD(P)H oxidoreductase family, implicated in NADPH regeneration
+12436	vw253	2026-11-29	I	SPAC26H5.09c		CDS	product	removed	gfo/idh/mocA family NAD(P)H oxidoreductase family, implicated in transcription
+12436	vw253	2026-11-29	I	SPAC5D6.07c	pxa1	CDS	product	added	PXA domain protein Pxa1, sorting nexin, implicated in vesicle-mediated transport, autophagy, lipid metabolism
+12436	vw253	2026-11-29	I	SPAC5D6.07c	pxa1	CDS	product	removed	PXA domain protein Pxa1, implicated in vesicle-mediated transport
+12436	vw253	2026-11-29	I	SPAC694.04c	myg1	CDS	colour	added	7
+12436	vw253	2026-11-29	I	SPAC694.04c	myg1	CDS	colour	removed	10
+12436	vw253	2026-11-29	I	SPAC694.04c	myg1	CDS	product	added	nuclear and mitochondrial 3'-5'-RNA exonuclease, human MYG1 ortholog
+12436	vw253	2026-11-29	I	SPAC694.04c	myg1	CDS	product	removed	nuclear/mitochondrial metal-dependent protein hydrolase, human MYG1 ortholog
+12436	vw253	2026-11-29	I	SPAC9E9.04		CDS	product	added	bcap family homolog, implicated ER quality control protein, or membrane sterol metabolism
+12436	vw253	2026-11-29	I	SPAC9E9.04		CDS	product	removed	bcap family homolog, implicated in a chaperone role or quality control in the ER
+12436	vw253	2026-11-29	I	SPAP11E10.01		CDS	product	added	oxidoreductase implicated in lysine biosynthesis or catabolism
+12436	vw253	2026-11-29	I	SPAP11E10.01		CDS	product	removed	oxidoreductase
+12436	vw253	2026-11-29	I	SPAPB1A10.15	arv1	CDS	colour	added	7
+12436	vw253	2026-11-29	I	SPAPB1A10.15	arv1	CDS	colour	removed	10
+12436	vw253	2026-11-29	I	SPAPB1A10.15	arv1	CDS	product	added	Arv1-like family GPI-biosynthesis protein Arv1, involved in GlcN-acylPI delivery
+12436	vw253	2026-11-29	I	SPAPB1A10.15	arv1	CDS	product	removed	Arv1-like family protein Arv1, implicated in sterol metabolism, or GPI biosynthesis
+12436	vw253	2026-11-29	II	SPBC115.03		CDS	product	added	gfo/idh/mocA family NAD(P)H oxidoreductase family, implicateed in NADPH regeneration
+12436	vw253	2026-11-29	II	SPBC115.03		CDS	product	removed	gfo/idh/mocA family NAD(P)H oxidoreductase family
+12436	vw253	2026-11-29	II	SPBC14F5.10c		CDS	product	added	ubiquitin-protein ligase E3, unknown biological role, implicated in protein quality control for misfolded or incompletely synthesized proteins
+12436	vw253	2026-11-29	II	SPBC14F5.10c		CDS	product	removed	ubiquitin-protein ligase E3, unknown biological role, implicated in protein catabolic process (predicted)
+12436	vw253	2026-11-29	II	SPBC29A10.12	oxs1	CDS	colour	added	7
+12436	vw253	2026-11-29	II	SPBC29A10.12	oxs1	CDS	colour	removed	2
+12436	vw253	2026-11-29	II	SPBC29A10.12	oxs1	CDS	product	added	ribosome hibernation protein Oxs1
+12436	vw253	2026-11-29	II	SPBC29A10.12	oxs1	CDS	product	removed	transcription coactivator, human coiled-coil domain-containing protein 124 homolog, implicated in ribosome hibernation and oxidative stress transcription activation, Oxs1
+12436	vw253	2026-11-29	II	SPBP8B7.27	mug30	CDS	product	added	HECT-type ubiquitin-protein ligase E3, found in association with TRAMP complex, implicated in RNA surveillance
+12436	vw253	2026-11-29	II	SPBP8B7.27	mug30	CDS	product	removed	HECT-type ubiquitin-protein ligase E3, found in association with TRAMP complex (predicted)
+12436	vw253	2026-11-29	II	SPBPB10D8.02c		CDS	colour	added	7
+12436	vw253	2026-11-29	II	SPBPB10D8.02c		CDS	colour	removed	10
+12436	vw253	2026-11-29	II	SPBPB10D8.02c		CDS	product	added	arylsulfatase, involved in sphingolipid metabolism
+12436	vw253	2026-11-29	II	SPBPB10D8.02c		CDS	product	removed	arylsulfatase, possibly hydrolyze sulfate esters from sulfated steroids, carbohydrates, proteoglycans, and glycolipids, implicated in vacuole related processes
 12433	vw253	2026-11-28	II	SPBC577.03c	nat9	CDS	product	added	tubulin N-terminal-methionine acetyltransferase Nat9, implicated in tubulin maturation, or regulation of microtubule cytoskeleton organization
 12433	vw253	2026-11-28	II	SPBC577.03c	nat9	CDS	product	removed	tubulin N-terminal-methionine acetyltransferase Nat9
 12428	vw253	2026-11-24	II	SPBC1539.02		CDS	product	added	nuclear protein, human IK ortholog, implicated in meiotic chromosome segregation, splicing, or RNA surveillance
