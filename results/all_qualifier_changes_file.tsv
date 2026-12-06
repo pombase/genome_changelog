@@ -1,4 +1,6 @@
 revision	user	date	chromosome	systematic_id	primary_name	feature_type	qualifier_type	added_or_removed	value
+12450	vw253	2026-12-04	I	SPAC27D7.04	omt2	CDS	colour	added	10
+12450	vw253	2026-12-04	I	SPAC27D7.04	omt2	CDS	colour	removed	7
 12439	vw253	2026-11-30	III	SPCC1919.12c	erm2	CDS	product	added	multi-spanning vacuolar membrane or ER peptidase M28 family, implicated in protein maturation or catabolism, or ERAD
 12439	vw253	2026-11-30	III	SPCC1919.12c	erm2	CDS	product	removed	multi-spanning vacuolar membrane peptidase M28 family, implicated in protein maturation or catabolism
 12436	vw253	2026-11-29	I	SPAC1B3.08		CDS	product	added	TREX2 complex Pci2 subunit-like, implicated in mRNA surveillance, processing or splicing
