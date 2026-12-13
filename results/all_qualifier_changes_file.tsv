@@ -1,4 +1,24 @@
 revision	user	date	chromosome	systematic_id	primary_name	feature_type	qualifier_type	added_or_removed	value
+12474	vw253	2026-12-12	I	SPAC6G9.05	pcd1	CDS	colour	added	10
+12474	vw253	2026-12-12	I	SPAC6G9.05	pcd1	CDS	colour	removed	7
+12474	vw253	2026-12-12	I	SPAC6G9.05	pcd1	CDS	product	added	8-oxo-(d)GTP pyrophosphatase/coenzyme A diphosphatase/8-oxo-(d)GTP pyrophosphatase, physiological role unclear
+12474	vw253	2026-12-12	I	SPAC6G9.05	pcd1	CDS	product	removed	coenzyme A diphosphatase (predicted)
+12464	vw253	2026-12-10	I	SPAC5H10.01	dgc1	CDS	colour	added	10
+12464	vw253	2026-12-10	I	SPAC5H10.01	dgc1	CDS	colour	removed	7
+12464	vw253	2026-12-10	I	SPAC5H10.01	dgc1	CDS	product	added	mitochondrial D-glutamate cyclase-like Dgc1
+12464	vw253	2026-12-10	I	SPAC5H10.01	dgc1	CDS	product	removed	mitochondrial D-glutamate cyclase Dgc1 (predicted)
+12464	vw253	2026-12-10	I	SPAC607.08c	mil1	CDS	colour	added	10
+12464	vw253	2026-12-10	I	SPAC607.08c	mil1	CDS	colour	removed	7
+12464	vw253	2026-12-10	I	SPAC607.08c	mil1	CDS	product	added	hydrolase implicated in vesicle-mediated transport, Mil1
+12464	vw253	2026-12-10	I	SPAC607.08c	mil1	CDS	product	removed	lipase/AP-1 adaptor complex binding protein Mil1 (predicted)
+12464	vw253	2026-12-10	I	SPAC6F6.13c		CDS	colour	added	10
+12464	vw253	2026-12-10	I	SPAC6F6.13c		CDS	colour	removed	7
+12464	vw253	2026-12-10	I	SPAC6F6.13c		CDS	product	added	hydrolase implicated in vesicle-mediated transport
+12464	vw253	2026-12-10	I	SPAC6F6.13c		CDS	product	removed	Golgi localized AP-1 adaptor complex binding protein
+12463	vw253	2026-12-10	I	SPAC1002.19	urg1	CDS	colour	added	10
+12463	vw253	2026-12-10	I	SPAC1002.19	urg1	CDS	colour	removed	7
+12463	vw253	2026-12-10	I	SPAC1002.19	urg1	CDS	product	added	GTP cyclohydrolase II-like protein Urg1
+12463	vw253	2026-12-10	I	SPAC1002.19	urg1	CDS	product	removed	GTP cyclohydrolase II Urg1 (predicted)
 12457	vw253	2026-12-07	I	SPAC12G12.10	wdr21	CDS	product	added	WD repeat protein, human DDB1 and CUL4-associated factor 4 ortholog Wdr21, substrate receptor or scaffold subunit
 12457	vw253	2026-12-07	I	SPAC12G12.10	wdr21	CDS	product	removed	WD repeat protein, human DDB1 and CUL4-associated factor 4 ortholog Wdr21
 12457	vw253	2026-12-07	I	SPAC22F3.05c	alp41	CDS	product	added	tubulin specific chaperone, GTPase Alp41
