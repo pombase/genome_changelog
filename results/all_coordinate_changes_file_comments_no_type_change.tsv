@@ -1,4 +1,6 @@
 revision	user	date	chromosome	systematic_id	primary_name	feature_type	added_or_removed	value	db_xref	pombase_reference	pombase_comments
+12491	vw253	2026-12-19	II	SPBTRNAASP.05		tRNA	added	complement(1602347..1602417)			
+12491	vw253	2026-12-19	II	SPBTRNAASP.05		tRNA	removed	1602347..1602417			
 12207	vw253	2026-08-25	I	SPSNORNA.42	snR90	snoRNA	added	complement(4937237..4937394)			
 12207	vw253	2026-08-25	I	SPSNORNA.90	snR90	snoRNA	removed	complement(4937237..4937394)			
 12185	pascal	2026-08-18	II	SPNCRNA.445		intron	added	complement(3874462..3874797)			
