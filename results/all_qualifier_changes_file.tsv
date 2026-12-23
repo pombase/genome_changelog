@@ -1,4 +1,19 @@
 revision	user	date	chromosome	systematic_id	primary_name	feature_type	qualifier_type	added_or_removed	value
+12501	vw253	2026-12-22	III	SPCC1020.07	pud2	CDS	EC_number	added	3.1.3.96
+12501	vw253	2026-12-22	III	SPCC1020.07		CDS	EC_number	removed	3.1.3.96
+12501	vw253	2026-12-22	III	SPCC1020.07	pud2	CDS	colour	added	7
+12501	vw253	2026-12-22	III	SPCC1020.07		CDS	colour	removed	7
+12501	vw253	2026-12-22	III	SPCC1020.07	pud2	CDS	db_xref	added	SPD:14/14G07
+12501	vw253	2026-12-22	III	SPCC1020.07		CDS	db_xref	removed	SPD:14/14G07
+12501	vw253	2026-12-22	III	SPCC1020.07	pud2	CDS	primary_name	added	pud2
+12501	vw253	2026-12-22	III	SPCC1020.07	pud2	CDS	product	added	pseudouridine-5'-phosphatase Pud2
+12501	vw253	2026-12-22	III	SPCC1020.07		CDS	product	removed	pseudouridine-5'-phosphatase (predicted)
+12501	vw253	2026-12-22	III	SPCC1020.07	pud2	CDS	systematic_id	added	SPCC1020.07
+12501	vw253	2026-12-22	III	SPCC1020.07		CDS	systematic_id	removed	SPCC1020.07
+12498	vw253	2026-12-22	I	SPAPB8E5.10	min8	CDS	product	added	mitochondrial respiratory complex IV regulator Min8/Mra1
+12498	vw253	2026-12-22	I	SPAPB8E5.10	min8	CDS	product	removed	mitochondrial respiratory complex/ATP synthase complex assembly protein Min8/Mra1
+12498	vw253	2026-12-22	II	SPBC3H7.08c	mra2	CDS	product	added	mitochondrial respiratory complex IV regulator Mra2
+12498	vw253	2026-12-22	II	SPBC3H7.08c	mra2	CDS	product	removed	mitochondrial respiratory complex/ ATP synthase assembly protein Mra2
 12474	vw253	2026-12-12	I	SPAC6G9.05	pcd1	CDS	colour	added	10
 12474	vw253	2026-12-12	I	SPAC6G9.05	pcd1	CDS	colour	removed	7
 12474	vw253	2026-12-12	I	SPAC6G9.05	pcd1	CDS	product	added	8-oxo-(d)GTP pyrophosphatase/coenzyme A diphosphatase/8-oxo-(d)GTP pyrophosphatase, physiological role unclear
